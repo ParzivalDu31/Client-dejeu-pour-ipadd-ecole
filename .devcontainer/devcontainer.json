@@ -1,0 +1,19 @@
+{
+  "name": "Cloud Browser",
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {},
+    "ghcr.io/devcontainers/features/desktop-lite:1": {}
+  },
+  "forwardPorts": [6080, 8080],
+  "portsAttributes": {
+    "6080": {
+      "label": "Bureau VNC",
+      "onAutoForward": "notify"
+    },
+    "8080": {
+      "label": "Neko WebRTC",
+      "onAutoForward": "notify"
+    }
+  }
+}
