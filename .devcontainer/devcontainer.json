@@ -1,18 +1,13 @@
 {
-  "name": "Cloud Browser",
-  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "name": "Neko Light",
+  "image": "https://microsoft.com",
   "features": {
-    "ghcr.io/devcontainers/features/docker-in-docker:2": {},
-    "ghcr.io/devcontainers/features/desktop-lite:1": {}
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
   },
-  "forwardPorts": [6080, 8080],
+  "forwardPorts":,
   "portsAttributes": {
-    "6080": {
-      "label": "Bureau VNC",
-      "onAutoForward": "notify"
-    },
     "8080": {
-      "label": "Neko WebRTC",
+      "label": "Neko",
       "onAutoForward": "notify"
     }
   }
